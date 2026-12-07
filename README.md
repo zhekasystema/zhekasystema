@@ -3,42 +3,58 @@
 Делаю сайты на WordPress, занимаюсь SEO и автоматизацией (n8n, боты, ИИ). Здесь — инструменты, которые написал для своих задач и выложил в открытый доступ.<br>
 I build WordPress sites and work on SEO and automation (n8n, bots, AI). Here are tools I wrote for my own work and made open source.
 
-🌐 [zhekasystema.ru](https://zhekasystema.ru)
+🌐 [zhekasystema.ru](https://zhekasystema.ru) · PHP · Swift · Python · Bash
 
 ---
 
-#### 🍎 macOS
+#### ⭐ С чего начать · Start here
 
-- **[mac-cleaner](https://github.com/zhekasystema/mac-cleaner)** — Честная очистка Mac: находит скрытые гигабайты (старые данные Telegram, модели ИИ браузеров, остатки программ) и удаляет только в Корзину<br><sub>An honest Mac cleaner that finds hidden gigabytes and only moves things to the Trash</sub>
-- **[macos-quick-actions](https://github.com/zhekasystema/macos-quick-actions)** — Быстрые действия Finder: сжатие фото в WebP и видео, водяной знак, PDF и аудио в текст<br><sub>Finder Quick Actions: WebP & video compression, watermark, PDF OCR, audio transcription</sub>
+| | |
+|---|---|
+| 🧹 **[mac-cleaner](https://github.com/zhekasystema/mac-cleaner)** | Честная очистка Mac: находит скрытые гигабайты, удаляет только в Корзину<br><sub>An honest Mac cleaner: finds hidden gigabytes, moves only to the Trash</sub> |
+| 📱 **[iphone-more-space](https://github.com/zhekasystema/iphone-more-space)** | Сжатие фото и видео и поиск дубликатов на iPhone, всё на устройстве<br><sub>On-device photo & video compression and duplicate finder for iPhone</sub> |
+| 🖼 **[lean-images](https://github.com/zhekasystema/lean-images)** | WebP и AVIF для WordPress в нескольких ширинах, оригиналы не меняются<br><sub>WebP & AVIF responsive images for WordPress, originals untouched</sub> |
+| 📺 **[tuvio-vpn](https://github.com/zhekasystema/tuvio-vpn)** | VPN для телевизоров Tuvio: AmneziaWG и VLESS/Reality для выбранных приложений<br><sub>Per-app AmneziaWG & VLESS/Reality VPN for Tuvio TVs</sub> |
 
-#### 📱 iOS
+---
 
-- **[iphone-more-space](https://github.com/zhekasystema/iphone-more-space)** — «Больше места»: сжатие фото (HEIC) и видео (HEVC) и поиск дубликатов на iPhone, всё на устройстве<br><sub>More Space: on-device photo and video compression and duplicate finder for iPhone</sub>
+#### 🍎 Mac и iPhone · Mac & iPhone
 
-#### 🧩 Плагины WordPress · WordPress plugins
+- **[mac-cleaner](https://github.com/zhekasystema/mac-cleaner)** — очистка Mac: старые данные Telegram, модели ИИ браузеров, остатки программ<br><sub>Mac cleaner: old Telegram data, browser AI models, app leftovers</sub>
+- **[macos-quick-actions](https://github.com/zhekasystema/macos-quick-actions)** — быстрые действия Finder: фото в WebP, сжатие видео, водяной знак, PDF и аудио в текст<br><sub>Finder Quick Actions: WebP, video compression, watermark, PDF OCR, transcription</sub>
+- **[iphone-more-space](https://github.com/zhekasystema/iphone-more-space)** — «Больше места»: фото в HEIC, видео в HEVC, дубликаты<br><sub>More Space: HEIC photos, HEVC videos, duplicates</sub>
 
-- **[ru-stem-search](https://github.com/zhekasystema/ru-stem-search)** — Быстрый поиск по основам русских слов (Snowball + MySQL FULLTEXT)<br><sub>Fast Russian stem-based search</sub>
-- **[metrika-popular](https://github.com/zhekasystema/metrika-popular)** — Популярные записи по данным Яндекс Метрики<br><sub>Most-read posts by Yandex Metrica views</sub>
-- **[ios-social-share](https://github.com/zhekasystema/ios-social-share)** — Кнопки «Поделиться» в стиле iPhone: VK, Telegram, MAX, OK, WhatsApp<br><sub>iPhone-style share buttons</sub>
-- **[short-slugs](https://github.com/zhekasystema/short-slugs)** — Короткие адреса записей<br><sub>Short post slugs</sub>
-- **[nb-video-embed](https://github.com/zhekasystema/nb-video-embed)** — Встраивание YouTube по ФЗ-152: до клика никаких запросов к YouTube и Google<br><sub>Privacy-friendly YouTube embeds: no requests until click</sub>
-- **[lean-images](https://github.com/zhekasystema/lean-images)** — WebP и AVIF в нескольких ширинах через picture и srcset, оригиналы не меняются<br><sub>WebP & AVIF responsive images, originals untouched</sub>
-- **[lean-redirects](https://github.com/zhekasystema/lean-redirects)** — Переадресации 301/410 с масками, журналом 404 и импортом CSV<br><sub>Lightweight redirects with wildcards and 404 log</sub>
-- **[lean-banners](https://github.com/zhekasystema/lean-banners)** — Зоны баннеров с ротацией, которая работает при кэше страниц<br><sub>Banner zones with cache-friendly rotation</sub>
-- **[photo-rows](https://github.com/zhekasystema/photo-rows)** — Фото в статьях: снимки подряд встают парами, одиночные обтекаются текстом<br><sub>Tidy photo pairs and text wrap in posts</sub>
-- **[wp-snippets](https://github.com/zhekasystema/wp-snippets)** — Небольшие mu-плагины: 410, ограничение входа, вложения, lazy-load и другое<br><sub>Small general-purpose mu-plugins</sub>
+#### 🧩 WordPress
+
+**Скорость и медиа · Speed & media**
+- **[lean-images](https://github.com/zhekasystema/lean-images)** — WebP и AVIF через picture и srcset<br><sub>WebP & AVIF via picture and srcset</sub>
+- **[nb-video-embed](https://github.com/zhekasystema/nb-video-embed)** — YouTube по ФЗ-152: до клика никаких запросов к Google<br><sub>Privacy-friendly YouTube embeds: no requests until click</sub>
+- **[photo-rows](https://github.com/zhekasystema/photo-rows)** — снимки подряд встают парами, одиночные обтекаются текстом<br><sub>Tidy photo pairs and text wrap in posts</sub>
+
+**Поиск, адреса, навигация · Search, URLs, navigation**
+- **[ru-stem-search](https://github.com/zhekasystema/ru-stem-search)** — быстрый поиск по основам русских слов<br><sub>Fast Russian stem-based search</sub>
+- **[lean-redirects](https://github.com/zhekasystema/lean-redirects)** — переадресации 301/410 с масками, журнал 404, импорт CSV<br><sub>Redirects with wildcards, 404 log, CSV import</sub>
+- **[short-slugs](https://github.com/zhekasystema/short-slugs)** — короткие адреса записей<br><sub>Short post slugs</sub>
+- **[metrika-popular](https://github.com/zhekasystema/metrika-popular)** — популярные записи по Яндекс Метрике<br><sub>Most-read posts by Yandex Metrica</sub>
+
+**Реклама и соцсети · Ads & sharing**
+- **[lean-banners](https://github.com/zhekasystema/lean-banners)** — зоны баннеров с ротацией, которая работает при кэше страниц<br><sub>Banner zones with cache-friendly rotation</sub>
+- **[ios-social-share](https://github.com/zhekasystema/ios-social-share)** — кнопки «Поделиться» в стиле iPhone: VK, Telegram, MAX, OK, WhatsApp<br><sub>iPhone-style share buttons</sub>
+
+**Набор mu-плагинов · mu-plugins**
+- **[wp-snippets](https://github.com/zhekasystema/wp-snippets)** — 13 мелочей: 410, ограничение входа, отключение комментариев, Дзен, переезд с Joomla<br><sub>13 small mu-plugins: 410, login limit, comments off, Zen feed, Joomla migration</sub>
+
+#### 🔍 SEO
+
+- **[seo-indexing-tools](https://github.com/zhekasystema/seo-indexing-tools)** — отправка страниц в поисковики: IndexNow, Google Indexing API, переобход Яндекса и GSC<br><sub>Push pages to search engines: IndexNow, Google Indexing API, Yandex & GSC recrawl</sub>
+- **[seo-monetization-prompt](https://github.com/zhekasystema/seo-monetization-prompt)** — промпт: как выбрать модель монетизации SEO-сайта<br><sub>Prompt for choosing a monetization model for an SEO site</sub>
 
 #### 🔐 VPN и прокси · VPN & proxy
 
-- **[vpn-server-setup](https://github.com/zhekasystema/vpn-server-setup)** — Xray: VLESS + REALITY, каскад серверов, российский трафик напрямую<br><sub>Xray server setup with cascading and split routing</sub>
-- **[api-proxy-tinyproxy](https://github.com/zhekasystema/api-proxy-tinyproxy)** — Свой прокси для ботов и серверов, которым не открываются API Telegram, OpenAI и другие<br><sub>Private HTTP proxy for bots that can't reach Telegram, OpenAI & other APIs</sub>
-- **[tuvio-amneziawg](https://github.com/zhekasystema/tuvio-amneziawg)** — VPN для телевизоров Tuvio (YaOS): AmneziaWG и VLESS/Reality, только для выбранных приложений<br><sub>Per-app AmneziaWG & VLESS/Reality VPN for Tuvio TVs</sub>
+- **[tuvio-vpn](https://github.com/zhekasystema/tuvio-vpn)** — VPN для телевизоров Tuvio (YaOS), только для выбранных приложений<br><sub>Per-app VPN for Tuvio TVs</sub>
+- **[vpn-server-setup](https://github.com/zhekasystema/vpn-server-setup)** — сервер Xray: VLESS + REALITY, каскад, российский трафик напрямую<br><sub>Xray server: VLESS + REALITY, cascading, split routing</sub>
+- **[api-proxy-tinyproxy](https://github.com/zhekasystema/api-proxy-tinyproxy)** — свой прокси для ботов, которым не открываются API Telegram, OpenAI и другие<br><sub>Private proxy for bots that can't reach Telegram, OpenAI & other APIs</sub>
 
 #### 🤖 Claude Code
 
-- **[claude-code-model-agents](https://github.com/zhekasystema/claude-code-model-agents)** — Субагенты: Haiku для рутины, Sonnet для работы и ревью, Opus-советник<br><sub>Subagents: Haiku for legwork, Sonnet for work & review, Opus advisor</sub>
-
-#### 📝 Промпты · Prompts
-
-- **[seo-monetization-prompt](https://github.com/zhekasystema/seo-monetization-prompt)** — Выбор модели монетизации SEO-сайта<br><sub>Choosing a monetization model for an SEO site</sub>
+- **[claude-code-model-agents](https://github.com/zhekasystema/claude-code-model-agents)** — субагенты: Haiku для рутины, Sonnet для работы и ревью, Opus-советник<br><sub>Subagents: Haiku for legwork, Sonnet for work & review, Opus advisor</sub>
