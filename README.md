@@ -10,6 +10,7 @@ I build WordPress sites and work on SEO and automation (n8n, bots, AI). Here are
 #### 🍎 macOS
 
 - **[mac-cleaner](https://github.com/zhekasystema/mac-cleaner)** — Честная очистка Mac: находит скрытые гигабайты (старые данные Telegram, модели ИИ браузеров, остатки программ) и удаляет только в Корзину<br><sub>An honest Mac cleaner that finds hidden gigabytes and only moves things to the Trash</sub>
+- **[macos-quick-actions](https://github.com/zhekasystema/macos-quick-actions)** — Быстрые действия Finder: сжатие фото в WebP и видео, водяной знак, PDF и аудио в текст<br><sub>Finder Quick Actions: WebP & video compression, watermark, PDF OCR, audio transcription</sub>
 
 #### 📱 iOS
 
