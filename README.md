@@ -11,12 +11,22 @@ I build WordPress sites and work on SEO and automation (n8n, bots, AI). Here are
 
 - **[mac-cleaner](https://github.com/zhekasystema/mac-cleaner)** — Честная очистка Mac: находит скрытые гигабайты (старые данные Telegram, модели ИИ браузеров, остатки программ) и удаляет только в Корзину<br><sub>An honest Mac cleaner that finds hidden gigabytes and only moves things to the Trash</sub>
 
+#### 📱 iOS
+
+- **[iphone-more-space](https://github.com/zhekasystema/iphone-more-space)** — «Больше места»: сжатие фото (HEIC) и видео (HEVC) и поиск дубликатов на iPhone, всё на устройстве<br><sub>More Space: on-device photo and video compression and duplicate finder for iPhone</sub>
+
 #### 🧩 Плагины WordPress · WordPress plugins
 
 - **[ru-stem-search](https://github.com/zhekasystema/ru-stem-search)** — Быстрый поиск по основам русских слов (Snowball + MySQL FULLTEXT)<br><sub>Fast Russian stem-based search</sub>
 - **[metrika-popular](https://github.com/zhekasystema/metrika-popular)** — Популярные записи по данным Яндекс Метрики<br><sub>Most-read posts by Yandex Metrica views</sub>
 - **[ios-social-share](https://github.com/zhekasystema/ios-social-share)** — Кнопки «Поделиться» в стиле iPhone: VK, Telegram, MAX, OK, WhatsApp<br><sub>iPhone-style share buttons</sub>
 - **[short-slugs](https://github.com/zhekasystema/short-slugs)** — Короткие адреса записей<br><sub>Short post slugs</sub>
+- **[nb-video-embed](https://github.com/zhekasystema/nb-video-embed)** — Встраивание YouTube по ФЗ-152: до клика никаких запросов к YouTube и Google<br><sub>Privacy-friendly YouTube embeds: no requests until click</sub>
+- **[lean-images](https://github.com/zhekasystema/lean-images)** — WebP и AVIF в нескольких ширинах через picture и srcset, оригиналы не меняются<br><sub>WebP & AVIF responsive images, originals untouched</sub>
+- **[lean-redirects](https://github.com/zhekasystema/lean-redirects)** — Переадресации 301/410 с масками, журналом 404 и импортом CSV<br><sub>Lightweight redirects with wildcards and 404 log</sub>
+- **[lean-banners](https://github.com/zhekasystema/lean-banners)** — Зоны баннеров с ротацией, которая работает при кэше страниц<br><sub>Banner zones with cache-friendly rotation</sub>
+- **[photo-rows](https://github.com/zhekasystema/photo-rows)** — Фото в статьях: снимки подряд встают парами, одиночные обтекаются текстом<br><sub>Tidy photo pairs and text wrap in posts</sub>
+- **[wp-snippets](https://github.com/zhekasystema/wp-snippets)** — Небольшие mu-плагины: 410, ограничение входа, вложения, lazy-load и другое<br><sub>Small general-purpose mu-plugins</sub>
 
 #### 🔐 VPN
 
