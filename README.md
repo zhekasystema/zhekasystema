@@ -29,10 +29,15 @@ I build WordPress sites and work on SEO and automation (n8n, bots, AI). Here are
 - **[photo-rows](https://github.com/zhekasystema/photo-rows)** — Фото в статьях: снимки подряд встают парами, одиночные обтекаются текстом<br><sub>Tidy photo pairs and text wrap in posts</sub>
 - **[wp-snippets](https://github.com/zhekasystema/wp-snippets)** — Небольшие mu-плагины: 410, ограничение входа, вложения, lazy-load и другое<br><sub>Small general-purpose mu-plugins</sub>
 
-#### 🔐 VPN
+#### 🔐 VPN и прокси · VPN & proxy
 
 - **[vpn-server-setup](https://github.com/zhekasystema/vpn-server-setup)** — Xray: VLESS + REALITY, каскад серверов, российский трафик напрямую<br><sub>Xray server setup with cascading and split routing</sub>
-- **[tuvio-amneziawg](https://github.com/zhekasystema/tuvio-amneziawg)** — AmneziaWG для телевизоров Tuvio (YaOS), VPN только для выбранных приложений<br><sub>AmneziaWG for Tuvio TVs with per-app VPN</sub>
+- **[api-proxy-tinyproxy](https://github.com/zhekasystema/api-proxy-tinyproxy)** — Свой прокси для ботов и серверов, которым не открываются API Telegram, OpenAI и другие<br><sub>Private HTTP proxy for bots that can't reach Telegram, OpenAI & other APIs</sub>
+- **[tuvio-amneziawg](https://github.com/zhekasystema/tuvio-amneziawg)** — VPN для телевизоров Tuvio (YaOS): AmneziaWG и VLESS/Reality, только для выбранных приложений<br><sub>Per-app AmneziaWG & VLESS/Reality VPN for Tuvio TVs</sub>
+
+#### 🤖 Claude Code
+
+- **[claude-code-model-agents](https://github.com/zhekasystema/claude-code-model-agents)** — Субагенты: Haiku для рутины, Sonnet для работы и ревью, Opus-советник<br><sub>Subagents: Haiku for legwork, Sonnet for work & review, Opus advisor</sub>
 
 #### 📝 Промпты · Prompts
 
