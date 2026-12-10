@@ -55,6 +55,10 @@ I build WordPress sites and work on SEO and automation (n8n, bots, AI). Here are
 - **[vpn-server-setup](https://github.com/zhekasystema/vpn-server-setup)** — сервер Xray: VLESS + REALITY, каскад, российский трафик напрямую<br><sub>Xray server: VLESS + REALITY, cascading, split routing</sub>
 - **[api-proxy-tinyproxy](https://github.com/zhekasystema/api-proxy-tinyproxy)** — свой прокси для ботов, которым не открываются API Telegram, OpenAI и другие<br><sub>Private proxy for bots that can't reach Telegram, OpenAI & other APIs</sub>
 
+#### 🎙 Видео в текст · Video to text
+
+- **[reels2text](https://github.com/zhekasystema/reels2text)** — рилсы в текст на вашем Mac: yt-dlp + Whisper, без API и ключей, результат в Markdown<br><sub>Reels to text on your Mac: yt-dlp + Whisper, no API keys, Markdown output</sub>
+
 #### 🤖 Claude Code
 
 - **[claude-code-model-agents](https://github.com/zhekasystema/claude-code-model-agents)** — субагенты: Haiku для рутины, Sonnet для работы и ревью, Opus-советник<br><sub>Subagents: Haiku for legwork, Sonnet for work & review, Opus advisor</sub>
