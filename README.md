@@ -37,6 +37,11 @@ I build WordPress sites and work on SEO and automation (n8n, bots, AI). Here are
 - **[short-slugs](https://github.com/zhekasystema/short-slugs)** — короткие адреса записей<br><sub>Short post slugs</sub>
 - **[metrika-popular](https://github.com/zhekasystema/metrika-popular)** — популярные записи по Яндекс Метрике<br><sub>Most-read posts by Yandex Metrica</sub>
 
+**Редакция и комментарии · Editors & comments**
+- **[editor-tweaks](https://github.com/zhekasystema/editor-tweaks)** — «Помощник редактора»: описание для поиска, чистая вставка из Word, видео по ссылке, чистый экран записи<br><sub>Editor helper: search description, clean paste, video by link, tidy edit screen</sub>
+- **[text-check](https://github.com/zhekasystema/text-check)** — «Проверка текста»: кнопка в редакторе, орфография и запятые (LanguageTool), свой словарь<br><sub>Spelling and punctuation check in the editor (LanguageTool), custom dictionary</sub>
+- **[comment-spam-guard](https://github.com/zhekasystema/comment-spam-guard)** — «Защита от спама»: ловушка, вопрос «3 + пять», лимит ссылок, запрещённые слова<br><sub>Comment spam protection without external services</sub>
+
 **Реклама и соцсети · Ads & sharing**
 - **[lean-banners](https://github.com/zhekasystema/lean-banners)** — зоны баннеров с ротацией, которая работает при кэше страниц<br><sub>Banner zones with cache-friendly rotation</sub>
 - **[ios-social-share](https://github.com/zhekasystema/ios-social-share)** — кнопки «Поделиться» в стиле iPhone: VK, Telegram, MAX, OK, WhatsApp<br><sub>iPhone-style share buttons</sub>
